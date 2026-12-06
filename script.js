@@ -77,10 +77,10 @@ const LV=['I love you ♡','aku sayang kamu','saranghae 💕','te quiero 🌹','
 $('.heart').onclick=e=>{toast(LV[li++%LV.length]);burst(e.clientX,e.clientY,45);vib([20,30,20])};
 
 // ===== love letter (slide 2) =====
-const PG=["*Terima kasih sudah memilih untuk hadir di dunia ini. Karna, dunia punya satu alasan lagi untuk terasa lebih hidup. Dan di antara begitu banyak kemungkinan yang ditawarkan kehidupan, aku bersyukur semesta mempertemukan jalanku denganmu.",
-"Terima kasih sudah tetap bertahan, bahkan ketika hidup tidak selalu memberimu alasan untuk merasa baik-baik saja, Tapi lihatlah, kamu berhasil sampai sejauh ini, dan itu bukan sesuatu yang sederhana.",
-"Selama 23 tahun ini, kamu sudah melewati begitu banyak hal, tumbuh melalui berbagai keadaan, Bahkan pada saat dunia tidak memberikan tepuk tangan, bahkan ketika usahamu luput dari perhatian. *Aku_melihat_semuanya,* dan aku bangga padamu.",
-"Terima kasih sudah jadi *orang_yang_hebat.* Semoga *kemenangan* selalu setia menemani langkahmu. Di usia yang baru ini, semoga semesta lebih sering berpihak kepadamu dan hidup memberimu banyak alasan untuk bahagia. ♡"],EM=['🥺','🫶','🥹','🌷'];let pg=0;
+const PG=["*ada sedikit pesan dari aku dibaca ya sayang. terimakasih udah lahir di dunia ini ya sayang, sudah buat hari hari yang murung ini jadi cerah karena kehadiran kamu, aku merasa beruntung banget karena punya pacar kayak kamu. makasih ya sayang udah milih aku jadi pacar kamu.",
+"kalau hari kamu berat atau butuh talk to someone kamu jangan lupa ya kalau ada pacar kamu ini yang siap dengerin semua keluh kesah kamu, mulai dari senang, sedih, kesal kamu semuanya aku dengerin sayang. makasih udah hadir di dunia dan jangan pernah nyerah ya sayang.",
+"selamat bertambah umur ya sayang, aku harap di umur kamu yang 22 tahun ini karir kamu semakin lancar dan satu persatu doa kamu di kabulkan. makasih udah bertahan sejauh ini sayang aku gatau apa aja yang udah kamu lewatin selama 22 tahun ini tapi yang aku tau kamu hebat bisa lewatin semuanya tanpa nyerah sama keadaan sayang",
+"terimakasih udah jadi orang yang hebat ya sayang. terus melangkah ke depan ya sayang, gatau nanti ada atau engga nya aku di hidup kamu kamu harus terus melangkah ke depan aku akan selalu dukung kamu dari jauh sampai kapan pun, dan aku harap kamu selalu jadi pacar aku terus sampai kapan pun. i very very love youu tia ♡."],EM=['🥺','🫶','🥹','🌷'];let pg=0;
 function startLetter(){pg=0;showPg()}
 function showPg(){$('#tw').innerHTML=PG[pg].split(' ').map((w,i)=>`<span style="animation-delay:${i*.07+.3}s">${w.startsWith('*')?'<mark>'+w.replace(/\*/g,'').replace(/_/g,' ')+'</mark>':w}</span> `).join('');
  $('#tn').textContent=pg<PG.length-1?'ketuk untuk lanjut ›':'hadiah berikutnya ♡'}
