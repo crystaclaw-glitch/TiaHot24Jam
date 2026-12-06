@@ -1,5 +1,5 @@
 // ✏️ Ganti nama panggilannya di sini
-const NAME = "Solasta";
+const NAME = "Tiaa";
 const $=s=>document.querySelector(s), S=[...document.querySelectorAll('.slide')];
 $('#nm').textContent=NAME; let c=0;
 // dots
