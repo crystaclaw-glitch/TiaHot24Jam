@@ -96,7 +96,7 @@ let pp=0;WD.forEach((w,i)=>{const b=document.createElement('div');b.className='b
  $('.spin').appendChild(b)});
 
 // ===== gift finale (slide 6) =====
-const FT="Tetaplah tumbuh. Tetaplah tersenyum. Dan tolong, jangan pernah percaya, bahkan sedetik pun, bahwa kehadiranmu di dunia ini tidak berarti. Kamu berarti, lebih dari yang bisa kuucapkan.";
+const FT="Tetap tumbuh jadi pribadi yang lebih baik lagi ya sayang. jangan pernah berfikir kalo kehadiran kamu ga berharga bahkan sedetik pun. di mata aku kamu sangat berharga lebih dari apapun yang ada di dunia ini. jangan pernah mencoba menyerah sama keadaan ya sayang kamu itu orang yang palinggg hebattt yang aku temuin.";
 let gt=0;const G=$('#gift'),HT=['ketuk 3x untuk membuka','sekali lagi... 👀','lagii lagi!'];
 function resetGift(){gt=0;G.className='gift';G.style.display='';G.style.setProperty('--s',1);$('#gift small').textContent=HT[0];$('#fin').classList.remove('show');$('.final').classList.remove('in');$('#ft').innerHTML=''}
 G.onclick=e=>{if(gt>=3)return;gt++;vib(30);G.classList.remove('shk');void G.offsetWidth;G.classList.add('shk');G.style.setProperty('--s',1+gt*.12);burst(e.clientX,e.clientY,15);
