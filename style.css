@@ -120,3 +120,13 @@ h1 span{display:inline-block;cursor:pointer;touch-action:manipulation}h1 span.bn
 .fin{display:none;flex-direction:column;align-items:center;gap:clamp(6px,1.6vh,14px);text-align:center}.fin.show{display:flex;animation:fi 1s}@keyframes fi{from{opacity:0;transform:scale(.9)}}
 .fw{font:italic 400 clamp(16px,2.3vw,22px)/1.5 'Playfair Display',serif;max-width:540px;min-height:4.5em}.fw span{display:inline-block;opacity:0;animation:wi .45s forwards}
 .final{opacity:0;transform:translateY(14px);transition:all 1.2s}.final.in{opacity:1;transform:none}
+/* strawberry pengganti lilin tengah */
+.cake{container-type:inline-size}
+.sb{position:absolute;left:49%;top:15%;transform:translate(-50%,-50%);font-size:17cqw;line-height:1;pointer-events:none;z-index:1;filter:drop-shadow(0 3px 4px #0003)}
+
+/* kertas surat jadi maroon, tulisan putih */
+.paper{background:#5c0f1c repeating-linear-gradient(transparent 0 31px,#7a2433 31px 32px);border-left:3px solid #f3b6bf}
+.paper .script{color:#ffd9df}
+.tw{color:#fff}
+.tw mark{background:linear-gradient(transparent 55%,#a3182c 55%);color:#fff}
+.paper .lnk{color:#f3c9cf}
